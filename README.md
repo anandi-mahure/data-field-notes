@@ -1,5 +1,7 @@
 # data-field-notes
 
+[![tests](https://github.com/anandi-mahure/data-field-notes/actions/workflows/tests.yml/badge.svg)](https://github.com/anandi-mahure/data-field-notes/actions/workflows/tests.yml)
+
 Short, runnable lessons on the work data people actually do, drawn from insurance data migration and analytics.
 
 Every lesson answers one real problem and follows the same shape:
@@ -26,10 +28,11 @@ Every lesson answers one real problem and follows the same shape:
 | # | Track | Lesson |
 | --- | --- | --- |
 | 01 | SQL | [Row count reconciliation](sql/01-row-count-reconciliation/) |
+| 02 | Python | [Reconciling two files with pandas](python/02-pandas-file-reconciliation/) |
 
 ## Run the tests
 
 ```bash
-pip install pytest
+pip install -r requirements.txt
 pytest -v
 ```
