@@ -29,6 +29,7 @@ Every lesson answers one real problem and follows the same shape:
 | --- | --- | --- |
 | 01 | SQL | [Row count reconciliation](sql/01-row-count-reconciliation/) |
 | 02 | Python | [Reconciling two files with pandas](python/02-pandas-file-reconciliation/) |
+| 03 | Data engineering | [Medallion layers: bronze, silver, gold](data-engineering/03-medallion-layers/) |
 
 ## Run the tests
 
